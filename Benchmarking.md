@@ -10,7 +10,7 @@ Generate a dataset of size 100MB per replica. Note that the `data` directory mus
 python3 tools/gen_data.py -c slog.conf -s 100 -su mb ./data
 ```
 
-Generate the same dataset above but with in human-readable format.
+Generate the same dataset above but with in human-readable format (but not readable for the machines).
 ```
 python3 tools/gen_data.py -c slog.conf -s 100 -su mb --as-text ./data
 ```
