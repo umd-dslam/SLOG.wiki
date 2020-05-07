@@ -50,7 +50,7 @@ $ python3 tools/admin.py local --start --image <image-name> <path-to-config-file
 ```
 You can optionally use the `-e` flag to set the environment variables. For example:
 ```
-$ python3 tools/admin.py local --start --image ctring/slog -e GLOG_v=1 examples/cluster.conf
+$ python3 tools/admin.py local --start --image ctring/slog examples/cluster.conf -e GLOG_v=1
 ```
 ## Stop a local-machine cluster
 ```
