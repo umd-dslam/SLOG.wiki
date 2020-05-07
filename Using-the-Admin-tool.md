@@ -27,7 +27,7 @@ $ docker build . -t <tag-name> --build-arg SLOG_ONLY=TRUE
 ```
 Occasionally, you need to include to tools to your image so that you can generate initial data for the cluster, but once you have the data, it is fine to exclude them.
 
-# Operating on a local-machine cluster
+# Operate on a local-machine cluster
 
 When running the cluster on the local machine (i.e. the same machine the admin tool is running from), each SLOG server is a process running in its own Docker container. These containers have their own subnet. You may put arbitrary strings for the IP addresses in the SLOG configuration file and the tool will automatically fill in the actual IP addresses. For example:
 ```
@@ -67,7 +67,7 @@ Where `<r>` is the replica number and `<p>` is the partition number. For example
 ```
 $ docker logs slog_0_0
 ```
-# Operating on a fully-distributed cluster
+# Operate on a fully-distributed cluster
 
 Make sure the IP addresses are correct in the SLOG configuration file. In all of the following commands, you might need to use the `-u` option to specify the username used to ssh to the remote machines.
 
