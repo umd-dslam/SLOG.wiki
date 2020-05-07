@@ -14,16 +14,16 @@ If you run a distributed cluster, set up SSH such that you can log into the mach
 # Build a Docker image
 You can use the [pre-built image](https://hub.docker.com/repository/docker/ctring/slog) `ctring/slog` but it might not be well-maintained so it is recommended that you build your own image. From the project root directory, run
 ```
-$ docker build . -t <tag-name>
+$ docker build . -t <image-name>
 ```
-If you're running on a single machine, `<tag-name>` can be anything. However, if you're running on a distributed cluster, you need to push the image to a remote repository, and the machines in your cluster will pull the image from it. In that case, you need to use the format `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
+If you're running on a single machine, `<image-name>` can be anything, but if you're running on a distributed cluster, you need to push the image to a remote repository, and the machines in your cluster will pull the image from it. The required image name format for the latter case is `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
 ```
-$ docker push <tag-name>
+$ docker push <image-name>
 ```
 
 Multiple images can be stored in the same repository by appending different tags to the name, for example `ctring/slog:test`. During development and testing, you can speed up build time by not including the tools to the image.
 ```
-$ docker build . -t <tag-name> --build-arg SLOG_ONLY=TRUE
+$ docker build . -t <image-name> --build-arg SLOG_ONLY=TRUE
 ```
 Occasionally, you need to include to tools to your image so that you can generate initial data for the cluster, but once you have the data, it is fine to exclude them.
 
