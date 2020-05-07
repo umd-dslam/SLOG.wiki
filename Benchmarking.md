@@ -24,7 +24,7 @@ python3 tools/gen_data.py -c examples/cluster.conf -s 1 -su gb /var/tmp
 
 The [Admin tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool) has the `gen_data` commands with the same functionality as the `gen_data` tool. For example, to generate a 100MB per replica dataset across the cluster, run the following command
 ```
-python3 tools/admins.py gen_data slog.conf -s 100 -su mb
+python3 tools/admin.py gen_data slog.conf -s 100 -su mb
 ```
 Note that to run this command, your Docker image must [contain the `gen_data` tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#build-a-docker-image). 
 
