@@ -29,7 +29,7 @@ Occasionally, you need to include to tools to your image so that you can generat
 
 # Operate on a local-machine cluster
 
-When running the cluster on the local machine (i.e. the same machine the admin tool is running from), each SLOG server is a process running in its own Docker container. These containers have their own subnet. You may put arbitrary strings for the IP addresses in the SLOG configuration file and the tool will automatically fill in the actual IP addresses. For example:
+When running the cluster on the local machine (i.e. the same machine where the admin tool is running from), each SLOG server is a process running in its own Docker container. These containers have their own subnet. You may put arbitrary strings for the IP addresses in the SLOG configuration file and the tool will automatically fill in the actual IP addresses. For example:
 ```
 replicas: {
     addresses: "machine1",
