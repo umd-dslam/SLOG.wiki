@@ -22,10 +22,11 @@ python3 tools/gen_data.py -c examples/cluster.conf -s 1 -su gb /var/tmp
 
 ## Generating data on remote machines
 
-The [Admin tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool) has the `gen_data` commands with the same functionality as the `gen_data` tool. To run this command, your Docker image must contain the `gen_data` tool. For example, to generate a 100MB per replica dataset across the cluster, run the following command
+The [Admin tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool) has the `gen_data` commands with the same functionality as the `gen_data` tool. For example, to generate a 100MB per replica dataset across the cluster, run the following command
 ```
 python3 tools/admins.py gen_data slog.conf -s 100 -su mb
 ```
+Note that to run this command, your Docker image must [contain the `gen_data` tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#build-a-docker-image). 
 
 # Running a benchmark
 You can run different kinds of workload with the benchmarking tool. To see what workloads are available, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. Next are a couple of examples for how to use the benchmarking tool.
