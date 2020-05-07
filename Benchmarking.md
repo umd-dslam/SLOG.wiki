@@ -27,3 +27,19 @@ python3 tools/admins.py gen_data slog.conf -s 100 -su mb
 ```
 
 # Running a benchmark
+You can run different kinds of workload with the benchmarking tool. To see what workloads are available, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. Next are a couple of examples for how to use the benchmarking tool.
+
+Run a benchmark that creates 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
+```
+build/benchmark -data_dir ./data -config slog.conf -num_txns=1000 -wl=basic -params="mh=50,num_records=10"
+``` 
+
+Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are printed out for debugging the tool itself.
+```
+build/benchmark -data_dir ./data -config slog.conf -num_txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
+```
+
+Run a benchmark in 10 seconds using the "1machine" workload and send all transactions to the machine at replica 1, partition 1.
+```
+build/benchmark -data_dir ./data -config slog.conf -duration=10 -wl=1machine -params="rep=1,part=1"
+```
