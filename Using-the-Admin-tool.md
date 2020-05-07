@@ -97,7 +97,7 @@ $ python3 tools/admin.py logs -a <address> <path-to-config-file>
 ```
 $ python3 tools/admin.py logs -rp <replica> <partition> <path-to-config-file>
 ```
-### Examples
+### Example
 ```
 # Tail the logs from machine with IP address 192.168.2.11
 $ python3 tools/admin.py logs -a 192.168.2.11 -f examples/cluster.conf 
