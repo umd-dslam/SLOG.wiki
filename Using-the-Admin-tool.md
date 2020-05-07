@@ -101,6 +101,7 @@ $ python3 tools/admin.py logs -rp <replica> <partition> <path-to-config-file>
 ```
 # Tail the logs from machine with IP address 192.168.2.11
 $ python3 tools/admin.py logs -a 192.168.2.11 -f examples/cluster.conf 
-# Get the logs from machine in replica 1 and holding partition 2
+
+# Get the logs from machine corresponding to replica 1 and partition 2
 $ python3 tools/admin.py logs -rp 1 2 -f examples/cluster.conf
 ```
