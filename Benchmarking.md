@@ -22,7 +22,7 @@ python3 tools/gen_data.py -c examples/cluster.conf -s 1 -su gb /var/tmp
 
 ## Generate data on remote machines
 
-The [Admin tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool) has the `gen_data` commands with the same functionality as the `gen_data` tool. For example, to generate a 100MB per replica dataset across the cluster, run the following command
+The [Admin tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool) has a `gen_data` command with the same functionalities as the `gen_data` tool. For example, to generate a 100MB per replica dataset across the cluster, run the following command
 ```
 python3 tools/admin.py gen_data slog.conf -s 100 -su mb
 ```
