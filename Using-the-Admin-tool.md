@@ -88,7 +88,7 @@ $ python3 tools/admin.py stop <path-to-config-file>
 $ python3 tools/admin.py status <path-to-config-file>
 ```
 ## Show logs of a machine
-In both of below commands, you can use the `-f` option to tail the logs indefinitely.
+In below commands, you may optionally use the `-f` option to tail the logs indefinitely.
 ### Select machine by address
 ```
 $ python3 tools/admin.py logs -a <address> <path-to-config-file>
