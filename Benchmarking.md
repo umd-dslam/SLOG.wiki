@@ -29,7 +29,7 @@ python3 tools/admins.py gen_data slog.conf -s 100 -su mb
 Note that to run this command, your Docker image must [contain the `gen_data` tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#build-a-docker-image). 
 
 # Run a benchmark
-You can run different kinds of workload with the benchmarking tool. For currently available workloads, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. When the benchmark finishes, some csv files containing data to be analysed are created in the current working directory. Next are a couple of examples to show how to use the benchmarking tool.
+You can run different kinds of workload with the benchmarking tool. For currently available workloads, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. When the benchmark finishes, some csv files containing data to be analysed later are created in the current working directory. Next are a couple of examples to show how to use the benchmarking tool.
 
 Run a benchmark that creates 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
 ```
