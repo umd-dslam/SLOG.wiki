@@ -103,5 +103,5 @@ $ python3 tools/admin.py logs -rp <replica> <partition> <path-to-config-file>
 $ python3 tools/admin.py logs -a 192.168.2.11 -f examples/cluster.conf 
 
 # Get the logs from machine corresponding to replica 1 and partition 2
-$ python3 tools/admin.py logs -rp 1 2 -f examples/cluster.conf
+$ python3 tools/admin.py logs -rp 1 2 examples/cluster.conf
 ```
