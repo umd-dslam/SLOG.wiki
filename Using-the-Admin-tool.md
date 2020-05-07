@@ -27,7 +27,7 @@ Multiple images can be stored in the same repository by appending different tags
 ```
 $ docker build . -t <image-name> --build-arg SLOG_ONLY=TRUE
 ```
-Occasionally, you need to include to tools to your image so that you can [generate initial data](https://github.com/ctring/SLOG/wiki/Benchmarking#generating-data-on-remote-machines) for the cluster, but once you have the data, it is fine to exclude them.
+Occasionally, you need to include the tools to your image so that you can [generate initial data](https://github.com/ctring/SLOG/wiki/Benchmarking#generating-data-on-remote-machines) for the cluster, but once you have the data, it is fine to exclude them.
 
 # Operate on a local-machine cluster
 
