@@ -3,7 +3,7 @@ When running a benchmark, we need the ability to specify the percentage of the m
 # Generating initial data
 
 ## Generating data on the local machine
-The `-h` shows the complete parameters that can be set for `gen_data`. The following are a few examples to get started.
+The `-h` option shows the complete parameters that can be set for `gen_data`. The following are a few examples to get you started.
 
 Generate a dataset of size 100MB per replica. Note that the `data` directory must exist before running the command.
 ```
