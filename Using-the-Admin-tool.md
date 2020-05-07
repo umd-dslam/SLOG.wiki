@@ -16,10 +16,12 @@ You can use the [pre-built image](https://hub.docker.com/repository/docker/ctrin
 ```
 $ docker build . -t <image-name>
 ```
-If you're running on a single machine, `<image-name>` can be anything, but if you're running on a distributed cluster, you need to push the image to a remote repository, and the machines in your cluster will pull the image from it. The required image name format for the latter case is `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
+If you're running on a distributed cluster, you need to push the image to a remote repository, and the machines in your cluster will pull the image from it. The required image name format for the latter case is `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
 ```
 $ docker push <image-name>
 ```
+
+If you're running locally, you can follow the above. Alternatively, you can avoid using the remote repository. The start command will need to be followed by `--no-pull`.
 
 Multiple images can be stored in the same repository by appending different tags to the name, for example `ctring/slog:test`. During development and testing, you can speed up build time by not including the tools to the image.
 ```
