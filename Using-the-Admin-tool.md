@@ -58,7 +58,7 @@ $ python3 tools/admin.py local --stop --image <image-name> <path-to-config-file>
 ```
 ## Show status of a local-machine cluster
 ```
-$ python3 tools/admin.py local --status <path-to-config-file>
+$ python3 tools/admin.py local --status --image <image-name> <path-to-config-file>
 ```
 ## Show logs of a machine
 Since this is on your local machine, you can simply run the Docker command directly
