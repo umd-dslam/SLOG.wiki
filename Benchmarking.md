@@ -41,7 +41,7 @@ Run a benchmark similar to above but with only 5 transactions, none of which is 
 build/benchmark -data_dir ./data -config slog.conf -num_txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
 ```
 
-Run a benchmark in 10 seconds using the "1machine" workload and send all transactions to the machine at replica 1, partition 1.
+Run a benchmark in 10 seconds using the "1machine" workload and send all transactions to the machine at replica 1, partition 1. This workload ensures that the transactions are single-home, single-partition and only the targeted machine is involved in processing the transactions.
 ```
 build/benchmark -data_dir ./data -config slog.conf -duration=10 -wl=1machine -params="rep=1,part=1"
 ```
