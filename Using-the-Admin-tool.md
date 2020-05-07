@@ -54,7 +54,7 @@ $ python3 tools/admin.py local --start --image ctring/slog -e GLOG_v=1 examples/
 ```
 ## Stop a local-machine cluster
 ```
-$ python3 tools/admin.py local --stop <path-to-config-file>
+$ python3 tools/admin.py local --stop --image <image-name> <path-to-config-file>
 ```
 ## Show status of a local-machine cluster
 ```
