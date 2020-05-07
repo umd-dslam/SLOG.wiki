@@ -1,4 +1,4 @@
-When running a benchmark, we need the ability to specify the percentage of the multi-home vs. single-home transactions, the percentage of single-partition vs. multi-partition transactions, etc. Therefore, the benchmarking tool need to know which replica the key is mastered and which partition it belongs to. To that end, we use the `gen_data` tool to deterministically generate data across the cluster as well as make a copy on the local machine to be used by the benchmarking tool. 
+When running a benchmark, we need the ability to specify the percentage of the multi-home vs. single-home transactions, the percentage of single-partition vs. multi-partition transactions, etc. Therefore, the benchmarking tool needs to know which replica the key is mastered and which partition it belongs to. To that end, we use the `gen_data` tool to deterministically generate data across the cluster as well as make a copy on the local machine to be used by the benchmarking tool. 
 
 # Generate initial data
 
