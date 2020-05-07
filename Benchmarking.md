@@ -31,7 +31,7 @@ Note that to run this command, your Docker image must [contain the `gen_data` to
 # Run a benchmark
 You can run different kinds of workload with the benchmarking tool. For currently available workloads, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. When the benchmark finishes, some csv files containing data to be analysed later will be created in the current working directory. The following are a couple of examples to show how to use the benchmarking tool.
 
-Run a benchmark that creates 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
+Run a benchmark that will send 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
 ```
 build/benchmark -data_dir ./data -config slog.conf -num_txns=1000 -wl=basic -params="mh=50,num_records=10"
 ``` 
