@@ -36,7 +36,7 @@ Run a benchmark that will send 1000 transactions using the "basic" workload with
 build/benchmark -data_dir ./data -config slog.conf -num_txns=1000 -wl=basic -params="mh=50,num_records=10"
 ``` 
 
-Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are printed out for debugging the tool itself.
+Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are printed out. This is for debugging the benchmarking tool itself.
 ```
 build/benchmark -data_dir ./data -config slog.conf -num_txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
 ```
