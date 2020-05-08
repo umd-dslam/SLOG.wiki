@@ -5,7 +5,7 @@ When running a benchmark, we need the ability to specify the percentage of the m
 ## Generate data on the local machine
 The `-h` option shows the complete parameters that can be set for `gen_data`. The following are a few examples to get you started.
 
-Generate a dataset of size 100MB per replica. Note that the `data` directory must exist before running the command.
+Generate a dataset of size 100MB per replica. The `data` directory must exist before running the command.
 ```
 python3 tools/gen_data.py -c slog.conf -s 100 -su mb ./data
 ```
