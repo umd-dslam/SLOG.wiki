@@ -9,7 +9,7 @@ $ pip install -r tools/requirements.txt
 
 This tool makes use of the Docker SDK for Python and runs each SLOG server in a Docker container so you need to [install Docker](https://docs.docker.com/get-docker/) on each machine that you're going to run SLOG on. You can use the [Docker install script](https://github.com/docker/docker-install) to expedite this process.
 
-If you run a distributed cluster, set up SSH such that you can log into the machines using keys instead of passwords. This is a good [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) for how to do that. You may use a single key for all machines.
+If you run a distributed cluster, set up SSH such that you can log into the machines using keys instead of passwords. [This](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) is a good guide for how to do that. You may use a single key for all machines.
 
 # Build a Docker image
 You can use the [pre-built image](https://hub.docker.com/repository/docker/ctring/slog) `ctring/slog` but it might not be well-maintained so it is recommended that you build your own image. From the project root directory, run
