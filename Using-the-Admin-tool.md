@@ -63,11 +63,11 @@ $ python3 tools/admin.py local --status --image <image-name> <path-to-config-fil
 ## Show logs of a machine
 Since this is on your local machine, you can simply run the Docker command directly
 ```
-$ docker logs slog_<r>_<p> -f
+$ docker logs slog_<r>_<p>
 ```
-Where `<r>` is the replica number and `<p>` is the partition number. For example, to show the logs from the server corresponding to partition 0 in replica 0, run
+Where `<r>` is the replica number and `<p>` is the partition number. You can optionally use the `-f` option to tail the logs indefinitely. For example, to keep tailing the logs from the server corresponding to partition 0 in replica 0, run
 ```
-$ docker logs slog_0_0
+$ docker logs slog_0_0 -f
 ```
 # Operate on a fully-distributed cluster
 
