@@ -13,7 +13,7 @@ Important: You must also configure the machine to [run Docker without `sudo`](ht
 
 If you run a distributed cluster, set up SSH such that you can log into the machines using keys instead of passwords. [This](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) is a good guide for how to do that. You may use a single key for all machines.
 
-Another method to use a key for SSH is to create the `~/.ssh/config` with the following format:
+Another method to use a key for SSH'ing is to create the `~/.ssh/config` file with the following format:
 ```
 Host host1
 Hostname 12.34.56.78
