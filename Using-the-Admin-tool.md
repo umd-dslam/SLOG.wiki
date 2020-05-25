@@ -15,12 +15,12 @@ If you run a distributed cluster, set up SSH such that you can log into the mach
 
 Another method to use a key for SSH'ing is to create the `~/.ssh/config` file with the following format:
 ```
-Host host1
+Host 12.34.56.78
 Hostname 12.34.56.78
 User ubuntu
 IdentityFile /path/to/key.pem
 
-Host host2
+Host 87.65.43.21
 Hostname 87.65.43.21
 User ubuntu
 IdentityFile /path/to/key.pem
