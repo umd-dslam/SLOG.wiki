@@ -45,3 +45,5 @@ Run a benchmark in 10 seconds using the "1machine" workload and send all transac
 ```
 build/benchmark -data_dir ./data -config slog.conf -duration=10 -wl=1machine -params="rep=1,part=1"
 ```
+
+Note: If you are benchmarking a local cluster, make sure you use the generated conf at `/var/tmp/slog.conf`.
