@@ -13,18 +13,7 @@ Important: You must also configure the machine to [run Docker without `sudo`](ht
 
 If you run a distributed cluster, set up SSH such that you can log into the machines using keys instead of passwords. [This](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) is a good guide for how to do that. You may use a single key for all machines.
 
-Another method to use a key for SSH'ing is to create the `~/.ssh/config` file with the following format:
-```
-Host 12.34.56.78
-Hostname 12.34.56.78
-User ubuntu
-IdentityFile /path/to/key.pem
-
-Host 87.65.43.21
-Hostname 87.65.43.21
-User ubuntu
-IdentityFile /path/to/key.pem
-```
+If you get the key files from your cloud provider (e.g. AWS), you need to [add your keys to the ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent) in order to use this tool. Note that using the keys via the `~/.ssh/config` file doesn't work with this tools.
 
 # Build a Docker image
 You can use the [pre-built image](https://hub.docker.com/repository/docker/ctring/slog) `ctring/slog` but it might not be well-maintained so it is recommended that you build your own image. From the project root directory, run
