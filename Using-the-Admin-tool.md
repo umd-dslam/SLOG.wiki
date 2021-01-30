@@ -29,7 +29,7 @@ If you're running locally, you can follow the above. Alternatively, you can avoi
 
 Multiple images can be stored in the same repository by appending different tags to the name, for example `ctring/slog:test`. During development and testing, you can speed up build time by not including the tools to the image.
 ```
-$ docker build . -t <image-name> --build-arg SLOG_ONLY=TRUE
+$ docker build . -t <image-name> 
 ```
 Occasionally, you need to include the tools to your image so that you can [generate initial data](https://github.com/ctring/SLOG/wiki/Benchmarking#generating-data-on-remote-machines) for the cluster, but once you have the data, it is fine to exclude them.
 
