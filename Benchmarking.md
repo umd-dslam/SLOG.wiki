@@ -29,16 +29,16 @@ python3 tools/admin.py gen_data slog.conf -s 100 -su mb --image <image>
 Note that to run this command, your Docker image must [contain the `gen_data` tool](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#build-a-docker-image). 
 
 # Run a benchmark
-You can run different kinds of workload with the benchmarking tool. For currently available workloads, see the source code in `benchmark.cpp`. The parameters of a workload can be found near the beginning of its source code in the `workload` directory. When the benchmark finishes, some csv files containing data to be analyzed later will be created in the current working directory. The following are a couple of examples to show how to use the benchmarking tool.
+You can run different kinds of workload with the benchmarking tool. For currently available workloads, see the latest code in [`benchmark.cpp`](https://github.com/ctring/SLOG/blob/master/service/benchmark.cpp). The parameters of a workload can be found near the beginning of its source code in the `workload` directory. When the benchmark finishes, some csv files containing data to be analyzed later will be created in the directory specified with `-out_dir` flag. The following are a couple of examples to show how to use the benchmarking tool.
 
 Run a benchmark that will send 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
 ```
-build/benchmark -data_dir ./data -config slog.conf -txns=1000 -wl=basic -params="mh=50,num_records=10"
+build/benchmark -data_dir ./data -config slog.conf -txns=1000 -wl=basic -params="mh=50,records=10"
 ``` 
 
-Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are printed out. This is for debugging the benchmarking tool itself.
+Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are written to a file in `./output` directory. That information is for debugging the benchmarking tool itself.
 ```
-build/benchmark -data_dir ./data -config slog.conf -txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
+build/benchmark -data_dir ./data -out_dir ./output -config slog.conf -txns=5 -wl=basic -params="mh=50,records=10" -dry_run -txn_profiles
 ```
 
 Note: If you are benchmarking a local cluster, make sure you use the [conf with real ip addresses](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#operate-on-a-local-machine-cluster).
