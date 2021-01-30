@@ -33,12 +33,12 @@ You can run different kinds of workload with the benchmarking tool. For currentl
 
 Run a benchmark that will send 1000 transactions using the "basic" workload with 50% chance of a transaction being multi-home, each transaction has 10 records.
 ```
-build/benchmark -data_dir ./data -config slog.conf -num_txns=1000 -wl=basic -params="mh=50,num_records=10"
+build/benchmark -data_dir ./data -config slog.conf -txns=1000 -wl=basic -params="mh=50,num_records=10"
 ``` 
 
 Run a benchmark similar to above but with only 5 transactions, none of which is actually sent to SLOG, and the content of the transactions are printed out. This is for debugging the benchmarking tool itself.
 ```
-build/benchmark -data_dir ./data -config slog.conf -num_txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
+build/benchmark -data_dir ./data -config slog.conf -txns=5 -wl=basic -params="mh=50,num_records=10" -dry_run -print_txn
 ```
 
 Note: If you are benchmarking a local cluster, make sure you use the [conf with real ip addresses](https://github.com/ctring/SLOG/wiki/Using-the-Admin-tool#operate-on-a-local-machine-cluster).
