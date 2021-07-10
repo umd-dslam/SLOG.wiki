@@ -13,7 +13,7 @@ Important: You must also configure the machine to [run Docker without `sudo`](ht
 
 If you run a distributed cluster, set up SSH such that you can log into the machines using keys instead of passwords. [This](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) is a good guide for how to do that. You may use a single key for all machines.
 
-If you get the key files from your cloud provider (e.g. AWS), you need to [add your keys to the ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent) in order to use this tool. Note that using the keys via the `~/.ssh/config` file doesn't work with this tools.
+If you get the key files from your cloud provider (e.g. AWS), you need to [add your keys to the ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent). Note that using the keys via the `~/.ssh/config` file doesn't work with this tools.
 
 # Build a Docker image
 From the project root directory, run
