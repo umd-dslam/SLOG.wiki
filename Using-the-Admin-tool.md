@@ -16,22 +16,16 @@ If you run a distributed cluster, set up SSH such that you can log into the mach
 If you get the key files from your cloud provider (e.g. AWS), you need to [add your keys to the ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent) in order to use this tool. Note that using the keys via the `~/.ssh/config` file doesn't work with this tools.
 
 # Build a Docker image
-You can use the [pre-built image](https://hub.docker.com/repository/docker/ctring/slog) `ctring/slog` but it might not be well-maintained so it is recommended that you build your own image. From the project root directory, run
+From the project root directory, run
 ```
 $ docker build . -t <image-name>
 ```
-If you're running on a distributed cluster, you need to push the image to a remote repository, and the machines in your cluster will pull the image from it. The required image name format for the latter case is `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
+If you're running on a distributed cluster, you need to push the image to a remote repository so that the machines in your cluster can pull the image. The required image name format for this case is `<user-name>/<repo-name>` (e.g. `ctring/slog`). To push the image, log in to Docker Hub with `docker login` then run
 ```
 $ docker push <image-name>
 ```
 
-If you're running locally, you can follow the above. Alternatively, you can avoid using the remote repository. The start command will need to be followed by `--no-pull`.
-
-Multiple images can be stored in the same repository by appending different tags to the name, for example `ctring/slog:test`. During development and testing, you can speed up build time by not including the tools to the image.
-```
-$ docker build . -t <image-name> 
-```
-Occasionally, you need to include the tools to your image so that you can [generate initial data](https://github.com/ctring/SLOG/wiki/Benchmarking#generating-data-on-remote-machines) for the cluster, but once you have the data, it is fine to exclude them.
+If you're running locally, you can follow the above. Alternatively, you can avoid using the remote repository. The start command of the admin tool will need to be followed by `--no-pull`.
 
 # Operate on a local-machine cluster
 
