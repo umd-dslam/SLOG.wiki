@@ -13,18 +13,18 @@ The `client_addresses` field is for the IP addresses of the benchmarking machine
 protocol: "tcp"
 num_partitions: 4
 replicas {
-  addresses: "3.133.140.119"
-  addresses: "3.15.22.122"
-  addresses: "3.220.230.157"
-  addresses: "44.193.39.16"
-  client_addresses: "3.141.38.12"
+  addresses: "10.0.0.1"
+  addresses: "10.0.0.2"
+  addresses: "10.0.0.3"
+  addresses: "10.0.0.4"
+  client_addresses: "10.0.0.5"
 }
 replicas {
-  addresses: "3.133.140.119"
-  addresses: "3.15.22.122"
-  addresses: "34.243.234.152"
-  addresses: "34.245.239.28"
-  client_addresses: "3.141.38.12"
+  addresses: "10.0.0.6"
+  addresses: "10.0.0.7"
+  addresses: "10.0.0.8"
+  addresses: "10.0.0.9"
+  client_addresses: "10.0.0.10"
 }
 
 # Initialize the storage with 1 billion records, each has 100 bytes in size
