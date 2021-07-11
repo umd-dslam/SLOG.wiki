@@ -6,7 +6,7 @@ Replace the addresses in the following config with your IP addresses then save i
 
 For simplicity, we only deploy with 2 regions in this guide; but this can easily be changed by adding more `replicas` to the configuration. The number of partitions can also be changed; make sure that the `num_partitions` field matches the number of `addresses` fields in each `replicas`.
 
-The `client_addresses` field is for the IP addresses of the benchmarking machines at each region. It is used to distribute the benchmark over multiple machines. If you only run the benchmark from your local machine, that field can be omitted; however, this might not generate a high enough workload.
+The `client_addresses` field is for the IP addresses of the benchmarking machines at each region. It is used to distribute the benchmark over multiple machines. If you only run the benchmark from your local machine, that field can be omitted; however, it might not generate a high enough workload.
 
 ```
 # Deployment
