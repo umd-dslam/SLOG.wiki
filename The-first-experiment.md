@@ -169,7 +169,7 @@ tools/microbenchmark.sh -a tools/admin.py -c slog.conf -i <docker-image> -o <out
 
 You might need to tweak the values in the `BENCHMARK_ARGS` variable at the beginning of this script.
 
-# Reading the result
+# Read the result
 
 Download [this Jupyter notebook](https://colab.research.google.com/drive/1NDTNqWXTOr5z_0damtCUPJfSzut1x68i?usp=sharing) and follow the instructions there to compute metrics from the output data.
 
