@@ -172,3 +172,9 @@ You might need to tweak the values in the `BENCHMARK_ARGS` variable at the begin
 # Reading the result
 
 Download [this Jupyter notebook](https://colab.research.google.com/drive/1NDTNqWXTOr5z_0damtCUPJfSzut1x68i?usp=sharing) and follow the instructions there to compute metrics from the output data.
+
+Install the prerequisite packages before running this notebook
+
+```
+pip3 install pyspark pandas numpy matplotlib
+```
